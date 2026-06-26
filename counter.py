@@ -7,3 +7,4 @@ for item in my_list:
     sum += item
 print(sum)
 
+#tests
